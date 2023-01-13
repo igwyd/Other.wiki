@@ -1,1 +1,2 @@
-Welcome to the Other wiki!
+* Kubernetes
+  * Common
